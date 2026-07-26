@@ -1,0 +1,5 @@
+- `[x]` Fix `PlayerSetupScreen.kt` compilation errors
+    - `[x]` Add `@OptIn(ExperimentalFoundationApi::class)`
+    - `[x]` Correct `ReorderableItem` parameter to `state`
+    - `[x]` Fix closing braces for `PlayerSetupScreen`
+- `[x]` Verify build with `./gradlew :app:compileDebugKotlin`

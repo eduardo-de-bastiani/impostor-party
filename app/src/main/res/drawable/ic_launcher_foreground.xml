@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Secret Agent Spy Mask Silhouette -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M34,44 C34,44 42,40 54,40 C66,40 74,44 74,44 C76,52 72,62 54,64 C36,62 32,52 34,44 Z" />
+    <path
+        android:fillColor="#1A0B2E"
+        android:pathData="M38,48 C42,48 46,50 48,53 C44,55 40,54 38,48 Z" />
+    <path
+        android:fillColor="#1A0B2E"
+        android:pathData="M70,48 C66,48 62,50 60,53 C64,55 68,54 70,48 Z" />
+    <!-- Fedora Top Hat -->
+    <path
+        android:fillColor="#E040FB"
+        android:pathData="M28,38 L80,38 L76,34 L68,22 L40,22 L32,34 Z" />
+    <path
+        android:fillColor="#FF4081"
+        android:pathData="M33,33 L75,33 L77,37 L31,37 Z" />
+</vector>
