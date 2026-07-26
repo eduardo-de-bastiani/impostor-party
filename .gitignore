@@ -25,3 +25,20 @@ replay_pid*
 
 # Kotlin Gradle plugin data, see https://kotlinlang.org/docs/whatsnew20.html#new-directory-for-kotlin-data-in-gradle-projects
 .kotlin/
+
+# Arquivos de chaves e certificados
+*.jks
+*.keystore
+
+# Propriedades locais e senhas
+local.properties
+.env
+
+# Firebase
+google-services.json
+
+# Pastas de compilação geradas automaticamente
+/build
+*/build
+.gradle/
+.idea/
